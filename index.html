@@ -1,7 +1,192 @@
 
 <!DOCTYPE html>
-<html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ALEX AUTO SPEED</title>
+
+<script type="module"
+src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
+</script>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  background: #121212;
+  color: #FFFFFF;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 20px;
+}
+.panel {
+  max-width: 460px;
+  margin: 25px auto;
+  padding: 25px;
+  background: #202020;
+  border: 1px solid #333333;
+  border-radius: 20px;
+}
+.logo {
+  font-size: 48px;
+  text-align: center;
+}
+h1 {
+  color: #FF981F;
+  text-align: center;
+  font-size: 28px;
+  margin: 12px 0;
+}
+.subtitle {
+  color: #AAAAAA;
+  text-align: center;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #444444;
+  margin: 24px 0;
+}
+.info {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+.label {
+  color: #AAAAAA;
+}
+.version {
+  color: #A3E635;
+  font-weight: bold;
+}
+button {
+  width: 100%;
+  padding: 18px 10px;
+  border: 0;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 12px;
+}
+.install {
+  background: #FF981F;
+  color: #111111;
+}
+.update {
+  background: transparent;
+  color: #FF981F;
+  border: 1px solid #FF981F;
+}
+.ota {
+  background: #292929;
+  color: #888888;
+  border: 1px solid #444444;
+}
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.note {
+  color: #AAAAAA;
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: center;
+}
+.footer {
+  color: #888888;
+  font-size: 12px;
+  text-align: center;
+}
+.warning {
+  color: #FFAA35;
+  font-size: 13px;
+  line-height: 1.6;
+}
+</style>
+</head>
+
 <body>
-<h1>ALEX AUTO SPEED - OK</h1>
+
+<div class="panel">
+
+<div class="logo">🏎️</div>
+
+<h1>ALEX AUTO SPEED</h1>
+
+<div class="subtitle">
+SMART GPS • WAZE HUD
+</div>
+
+<hr>
+
+<div class="info">
+  <span class="label">Thiết bị</span>
+  <strong>ESP32 CYD 2.8"</strong>
+</div>
+
+<div class="info">
+  <span class="label">Phiên bản dự kiến</span>
+  <span class="version">K2.4.16.6</span>
+</div>
+
+<div class="info">
+  <span class="label">Kết nối</span>
+  <strong>USB Serial</strong>
+</div>
+
+<hr>
+
+<esp-web-install-button manifest="./manifest.json">
+
+  <button class="install" slot="activate">
+    CÀI ĐẶT MẠCH MỚI
+  </button>
+
+  <span class="warning" slot="unsupported">
+    Vui lòng mở website bằng Chrome
+    hoặc Edge trên máy tính.
+  </span>
+
+  <span class="warning" slot="not-allowed">
+    Website cần sử dụng HTTPS.
+  </span>
+
+</esp-web-install-button>
+
+<button class="update" disabled>
+  NÂNG CẤP FIRMWARE<br>
+  <small>Đang phát triển</small>
+</button>
+
+<button class="ota" disabled>
+  CẬP NHẬT QUA WIFI<br>
+  <small>Đang phát triển</small>
+</button>
+
+<hr>
+
+<div class="note">
+  Kết nối ESP32 bằng cáp USB dữ liệu.<br>
+  Chỉ sử dụng firmware tương thích.<br>
+  Không rút cáp trong quá trình cài đặt.<br>
+  Cài đặt mới có thể xóa dữ liệu cũ.
+</div>
+
+<hr>
+
+<div class="footer">
+  © 2026 ALEX AUTO SPEED<br>
+  Developed by ALEX<br>
+  Firmware Center V1.0
+</div>
+
+</div>
+
 </body>
 </html>
