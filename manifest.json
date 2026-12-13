@@ -1,7 +1,6 @@
-
 {
-  "name": "ESP32 WAZE HUD",
-  "version": "K2.4.16.6",
+  "name": "ALEX AUTO SPEED - WAZE HUD",
+  "version": "K2.4.16.6.1",
   "new_install_prompt_erase": true,
   "builds": [
     {
