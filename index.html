@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESP32 WAZE HUD</title>
+
+<script type="module"
+src="https://unpkg.com/esp-web-tools@10/dist/web/install-button.js?module">
+</script>
+
+<style>
+body {
+  background: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+  padding: 25px;
+}
+.panel {
+  max-width: 420px;
+  margin: 30px auto;
+  background: #202020;
+  padding: 30px;
+  border-radius: 18px;
+}
+h1 {
+  color: #FF981F;
+}
+.version {
+  color: #A3E635;
+  font-size: 22px;
+}
+button {
+  background: #FF981F;
+  color: #111;
+  border: none;
+  padding: 18px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+}
+.note {
+  color: #AAAAAA;
+  font-size: 13px;
+  line-height: 1.6;
+}
+</style>
+</head>
+
+<body>
+<div class="panel">
+
+<h1>ESP32 WAZE HUD</h1>
+<p>TRUNG TÂM CẬP NHẬT FIRMWARE</p>
+
+<hr>
+
+<p>Thiết bị: ESP32 CYD 2.8 inch</p>
+<p class="version">K2.4.16.6</p>
+
+<esp-web-install-button manifest="./manifest.json">
+  <button slot="activate">
+    KẾT NỐI & NẠP FIRMWARE
+  </button>
+  <span slot="unsupported">
+    Vui lòng sử dụng Chrome hoặc Edge trên PC.
+  </span>
+  <span slot="not-allowed">
+    Website cần kết nối HTTPS.
+  </span>
+</esp-web-install-button>
+
+<p class="note">
+  Kết nối ESP32 với máy tính bằng cáp USB.<br>
+  Không rút cáp trong quá trình nạp firmware.
+</p>
+
+<hr>
+<p class="note">PHAM HONG KIEN - ESP32 HUD</p>
+
+</div>
+</body>
+</html>
